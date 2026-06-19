@@ -1,4 +1,3 @@
-# emotion-data-analysis
 # Emotion Data Analysis
 
 ## 프로젝트 소개
